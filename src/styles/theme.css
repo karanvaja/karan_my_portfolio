@@ -1,0 +1,131 @@
+/* ============================================
+   THEME VARIABLES - Akshar Sudra Portfolio
+   ============================================ */
+
+:root {
+    /* ----- Primary Colors ----- */
+    --primary: #2affb6;
+    --primary-dark: #00cc77;
+    --primary-light: #6affcc;
+    --primary-glow: rgba(42, 255, 182, 0.3);
+
+    /* ----- Background Colors ----- */
+    --bg-dark: #0b0d15;
+    --bg-darker: #05080c;
+    --bg-card: #111824;
+    --bg-card-hover: #18212f;
+    --bg-input: #0b111e;
+    --bg-nav: rgba(11, 13, 21, 0.96);
+
+    /* ----- Text Colors ----- */
+    --text-light: #e0e5f0;
+    --text-white: #f0f6ff;
+    --text-muted: #8892b0;
+    --text-body: #b0c0e0;
+    --text-dark: #6a7a99;
+
+    /* ----- Border Colors ----- */
+    --border-color: #1f2a3e;
+    --border-light: #2a3a55;
+    --border-hover: #2affb6;
+
+    /* ----- Status Colors ----- */
+    --success: #2affb6;
+    --warning: #ffd700;
+    --danger: #ff4757;
+    --info: #1a8cff;
+
+    /* ----- Shadows ----- */
+    --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 48px rgba(0, 0, 0, 0.5);
+    --shadow-glow: 0 0 30px rgba(42, 255, 182, 0.15);
+
+    /* ----- Spacing ----- */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+
+    /* ----- Font Sizes ----- */
+    --font-xs: 0.75rem;
+    --font-sm: 0.875rem;
+    --font-base: 1rem;
+    --font-lg: 1.125rem;
+    --font-xl: 1.25rem;
+    --font-2xl: 1.5rem;
+    --font-3xl: 2rem;
+    --font-4xl: 2.5rem;
+    --font-5xl: 3rem;
+
+    /* ----- Border Radius ----- */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-full: 9999px;
+
+    /* ----- Transitions ----- */
+    --transition-fast: 0.15s;
+    --transition-base: 0.3s;
+    --transition-slow: 0.5s;
+}
+
+/* ============================================
+   UTILITY CLASSES USING VARIABLES
+   ============================================ */
+
+.bg-primary {
+    background: var(--primary);
+}
+
+.bg-dark {
+    background: var(--bg-dark);
+}
+
+.bg-card {
+    background: var(--bg-card);
+}
+
+.text-primary {
+    color: var(--primary);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.text-body {
+    color: var(--text-body);
+}
+
+.text-light {
+    color: var(--text-light);
+}
+
+.border-primary {
+    border-color: var(--primary);
+}
+
+.border-card {
+    border-color: var(--border-color);
+}
+
+.shadow-glow {
+    box-shadow: var(--shadow-glow);
+}
+
+.shadow-md {
+    box-shadow: var(--shadow-md);
+}
+
+.rounded-card {
+    border-radius: var(--radius-lg);
+}
+
+.rounded-full {
+    border-radius: var(--radius-full);
+}

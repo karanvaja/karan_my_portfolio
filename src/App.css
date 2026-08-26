@@ -1,0 +1,25 @@
+/* Additional App styles */
+.btn-primary {
+    background: transparent;
+    border: 1.5px solid #2affb6;
+    color: #2affb6;
+    padding: 10px 26px;
+    border-radius: 40px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    backdrop-filter: blur(4px);
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+    background: #2affb6;
+    color: #0b0d15;
+    box-shadow: 0 0 24px #2affb680;
+    transform: scale(1.02);
+}

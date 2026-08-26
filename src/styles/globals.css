@@ -1,0 +1,431 @@
+/* ============================================
+   GLOBAL STYLES - Akshar Sudra Portfolio
+   ============================================ */
+
+/* ----- Reset & Base ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background: #0b0d15;
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #e0e5f0;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ----- Typography ----- */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: #f0f6ff;
+}
+
+p {
+  color: #b0c0e0;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ----- Container ----- */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ----- Highlight Color ----- */
+.highlight {
+  color: #2affb6;
+}
+
+.text-muted {
+  color: #8892b0;
+}
+
+/* ----- Section Base ----- */
+.section {
+  padding: 60px 0;
+  position: relative;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.section-title i {
+  color: #2affb6;
+  font-size: 2rem;
+}
+
+.section-subtitle {
+  color: #8892b0;
+  margin-bottom: 30px;
+  font-size: 0.95rem;
+  max-width: 700px;
+}
+
+/* ----- Buttons ----- */
+.btn-primary {
+  background: transparent;
+  border: 1.5px solid #2affb6;
+  color: #2affb6;
+  padding: 10px 26px;
+  border-radius: 40px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.btn-primary:hover {
+  background: #2affb6;
+  color: #0b0d15;
+  box-shadow: 0 0 24px #2affb680;
+  transform: scale(1.02);
+}
+
+.btn-outline-light {
+  border: 1px solid #8892b0;
+  color: #ccd6f6;
+  padding: 8px 20px;
+  border-radius: 40px;
+  transition: 0.3s;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.btn-outline-light:hover {
+  border-color: #2affb6;
+  color: #2affb6;
+  box-shadow: 0 0 12px #2affb655;
+}
+
+/* ----- Cards Base ----- */
+.card {
+  background: #111824;
+  border-radius: 16px;
+  border: 1px solid #1a2335;
+  padding: 24px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #2affb6;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ----- Grid Systems ----- */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ----- Flex Utilities ----- */
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.gap-10 { gap: 10px; }
+.gap-16 { gap: 16px; }
+.gap-20 { gap: 20px; }
+.gap-24 { gap: 24px; }
+.gap-30 { gap: 30px; }
+
+/* ----- Text Utilities ----- */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.text-uppercase { text-transform: uppercase; }
+.text-capitalize { text-transform: capitalize; }
+
+.fw-400 { font-weight: 400; }
+.fw-500 { font-weight: 500; }
+.fw-600 { font-weight: 600; }
+.fw-700 { font-weight: 700; }
+
+.fs-small { font-size: 0.85rem; }
+.fs-base { font-size: 1rem; }
+.fs-large { font-size: 1.25rem; }
+.fs-xl { font-size: 1.5rem; }
+.fs-2xl { font-size: 2rem; }
+.fs-3xl { font-size: 2.5rem; }
+.fs-4xl { font-size: 3rem; }
+
+/* ----- Spacing Utilities ----- */
+.m-0 { margin: 0; }
+.m-10 { margin: 10px; }
+.m-20 { margin: 20px; }
+.m-30 { margin: 30px; }
+
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.mt-30 { margin-top: 30px; }
+.mt-40 { margin-top: 40px; }
+
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+.mb-30 { margin-bottom: 30px; }
+.mb-40 { margin-bottom: 40px; }
+
+.p-0 { padding: 0; }
+.p-10 { padding: 10px; }
+.p-20 { padding: 20px; }
+.p-30 { padding: 30px; }
+
+.py-10 { padding-top: 10px; padding-bottom: 10px; }
+.py-20 { padding-top: 20px; padding-bottom: 20px; }
+.py-30 { padding-top: 30px; padding-bottom: 30px; }
+.py-60 { padding-top: 60px; padding-bottom: 60px; }
+
+.px-10 { padding-left: 10px; padding-right: 10px; }
+.px-20 { padding-left: 20px; padding-right: 20px; }
+.px-30 { padding-left: 30px; padding-right: 30px; }
+
+/* ----- Border Utilities ----- */
+.border { border: 1px solid #1a2335; }
+.border-top { border-top: 1px solid #1a2335; }
+.border-bottom { border-bottom: 1px solid #1a2335; }
+.border-left { border-left: 1px solid #1a2335; }
+.border-right { border-right: 1px solid #1a2335; }
+
+.rounded-8 { border-radius: 8px; }
+.rounded-12 { border-radius: 12px; }
+.rounded-16 { border-radius: 16px; }
+.rounded-20 { border-radius: 20px; }
+.rounded-full { border-radius: 9999px; }
+
+/* ----- Status / Badge Colors ----- */
+.badge {
+  display: inline-block;
+  padding: 2px 12px;
+  border-radius: 30px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-success {
+  background: #2affb6;
+  color: #0b0d15;
+}
+
+.badge-warning {
+  background: #ffd700;
+  color: #0b0d15;
+}
+
+.badge-danger {
+  background: #ff4757;
+  color: #fff;
+}
+
+.badge-info {
+  background: #1a8cff;
+  color: #fff;
+}
+
+.badge-cyber {
+  background: #1a253a;
+  color: #2affb6;
+  border: 1px solid #2affb655;
+}
+
+/* ----- Tag / Chip ----- */
+.tag {
+  background: #1a263a;
+  padding: 4px 14px;
+  border-radius: 30px;
+  font-size: 0.75rem;
+  color: #b0d0f0;
+  border: 1px solid #2a3a55;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.tag:hover {
+  border-color: #2affb6;
+  color: #2affb6;
+}
+
+/* ----- Scrollbar ----- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141824;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2affb6;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00cc77;
+}
+
+/* ----- Selection ----- */
+::selection {
+  background: #2affb6;
+  color: #0b0d15;
+}
+
+::-moz-selection {
+  background: #2affb6;
+  color: #0b0d15;
+}
+
+/* ----- Focus Styles ----- */
+:focus-visible {
+  outline: 2px solid #2affb6;
+  outline-offset: 2px;
+}
+
+/* ----- Loading / Skeleton ----- */
+.skeleton {
+  background: linear-gradient(90deg, #141824 25%, #1a2335 50%, #141824 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ============================================
+   RESPONSIVE GLOBAL
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  
+  .section {
+    padding: 40px 0;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+  }
+  
+  .container {
+    padding: 0 20px;
+  }
+  
+  .flex-between {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .fs-4xl { font-size: 2.2rem; }
+  .fs-3xl { font-size: 2rem; }
+  .fs-2xl { font-size: 1.6rem; }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 30px 0;
+  }
+  
+  .section-title {
+    font-size: 1.3rem;
+  }
+  
+  .container {
+    padding: 0 16px;
+  }
+  
+  .fs-4xl { font-size: 1.8rem; }
+  .fs-3xl { font-size: 1.6rem; }
+  .fs-2xl { font-size: 1.3rem; }
+  
+  .btn-primary {
+    padding: 8px 18px;
+    font-size: 0.85rem;
+  }
+}
